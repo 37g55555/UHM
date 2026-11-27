@@ -23,10 +23,10 @@ class Config:
     lr_dec_factor = 10
 
     ## testing config
-    test_batch_size = 2
+    test_batch_size = 1
 
     ## others
-    dataset = 'HARP' # 'HARP', 'Goliath', 'Custom'
+    dataset = 'Custom' # 'HARP', 'Goliath', 'Custom'
     num_thread = 16
     num_gpus = 1
     continue_train = False
@@ -84,9 +84,9 @@ class Config:
             self.from_code_loss_weight = 1
             self.joint_proj_code_loss_weight = 0.1
             self.forearm_code_loss_weight = 0.1
-            self.depthmap_loss_weight = 1
+            self.depthmap_loss_weight = 0
             self.mask_loss_weight = 1
-            self.shadow_loss_weight = 1
+            self.shadow_loss_weight = 0
             self.shadow_reg_weight = 0.1
             self.shadow_tv_reg_weight = 100
             
@@ -97,9 +97,9 @@ class Config:
             self.from_code_loss_weight = 1
             self.joint_proj_code_loss_weight = 1
             self.forearm_code_loss_weight = 1
-            self.depthmap_loss_weight = 10
+            self.depthmap_loss_weight = 0
             self.mask_loss_weight = 10
-            self.shadow_loss_weight = 1
+            self.shadow_loss_weight = 0
             self.shadow_reg_weight = 0.1
             self.shadow_tv_reg_weight = 100
             
